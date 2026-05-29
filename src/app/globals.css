@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+:root {
+  --background: #08080A;
+  --foreground: #F3F4F6;
+  --axis-burgundy: #AE1245;
+  --axis-burgundy-glow: rgba(174, 18, 69, 0.4);
+  --gold-accent: #D4AF37;
+  --card-bg: rgba(18, 18, 22, 0.75);
+  --border-glow: rgba(255, 255, 255, 0.08);
+}
+
+@theme {
+  --color-bg-dark: #08080A;
+  --color-surface-dark: #121216;
+  --color-axis-pink: #AE1245;
+  --color-gold: #D4AF37;
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* Base Body Configuration */
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-panel-glow {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(174, 18, 69, 0.3);
+  box-shadow: 0 8px 32px 0 var(--axis-burgundy-glow);
+}
+
+/* Glow effects */
+.glow-burgundy {
+  box-shadow: 0 0 40px 5px var(--axis-burgundy-glow);
+}
+
+.glow-emerald {
+  box-shadow: 0 0 40px 5px rgba(16, 185, 129, 0.25);
+}
+
+.glow-gold {
+  box-shadow: 0 0 40px 5px rgba(212, 175, 55, 0.25);
+}
+
+/* Custom Scrollbar for chat and comparison tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(8, 8, 10, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--axis-burgundy);
+}
+
+/* Text Shimmer Effect */
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.shimmer-text {
+  background: linear-gradient(90deg, #F3F4F6 0%, #AE1245 40%, #D4AF37 60%, #F3F4F6 100%);
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+/* Scanline Effect for AI analysis */
+.scanlines {
+  position: relative;
+  overflow: hidden;
+}
+
+.scanlines::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 2;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+@keyframes scanline-move {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.scan-laser {
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(to right, transparent, var(--axis-burgundy), #E11D48, var(--axis-burgundy), transparent);
+  animation: scanline-move 3s linear infinite;
+  z-index: 10;
+  opacity: 0.8;
+}
+
+/* Premium Credit Card aspect ratios and reflections */
+.card-perspective {
+  perspective: 1000px;
+}
+
+.card-inner {
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.card-front, .card-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+}
+
+/* Mesh Gradients */
+.bg-mesh-gradient {
+  background-color: #08080a;
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(174, 18, 69, 0.15) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, rgba(59, 130, 246, 0.12) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, rgba(16, 185, 129, 0.08) 0px, transparent 50%);
+}

@@ -1,0 +1,942 @@
+AI-Powered Credit Card Recommendation Engine
+FreechargeBiz × Axis Bank
+Product Requirement Document (PRD), User Stories & Prototype Strategy
+Prepared by: Saketh Lingerker
+
+Table of Contents
+Executive Summary
+Problem Statement
+Product Vision & Goals
+User Personas
+Core Features
+End-to-End User Journey
+Detailed Screen Flow
+Technical Architecture
+Data Strategy
+Recommendation Engine Logic
+Security & Privacy Strategy
+User Stories & Acceptance Criteria
+Prioritization Framework (MoSCoW)
+Prototype Design Strategy
+Conclusion
+
+
+
+
+
+
+
+
+1. Executive Summary
+Product Name
+Axis SmartMatch AI
+Product Vision
+To build India’s most trusted AI-powered credit card discovery experience that transforms complex financial choices into simple, personalized, and explainable recommendations.
+Mission Statement
+Help users discover the right Axis/Freecharge credit card in under 3 minutes using behavioral insights, explainable AI, and frictionless onboarding.
+Product Overview
+The current credit card discovery process in India is highly fragmented and confusing. Users often struggle to compare multiple cards, understand reward systems, and determine which card best matches their spending behavior.
+Most traditional recommendation platforms:
+rely on long forms
+provide generic recommendations
+lack personalization
+create onboarding fatigue
+fail to explain recommendations clearly
+Axis SmartMatch AI solves this problem using:
+conversational onboarding
+AI-driven personalization
+consent-based financial insights
+explainable recommendations
+projected savings estimation
+The system intelligently recommends the most suitable Axis/Freecharge credit card based on:
+spending behavior
+lifestyle patterns
+financial goals
+reward preferences
+eligibility likelihood
+
+2. Problem Statement
+Current Market Challenges
+The current credit card marketplace journey is broken because users are forced to:
+manually compare dozens of cards
+understand complex reward systems
+complete lengthy onboarding forms
+submit sensitive data before understanding value
+apply without knowing eligibility likelihood
+Traditional platforms focus more on lead generation than personalized recommendations.
+As a result:
+users experience decision fatigue
+onboarding drop-offs are high
+trust in financial recommendation platforms is low
+customers often select unsuitable cards
+card activation and retention rates remain poor
+
+Why Existing Journeys Fail
+
+
+3. Product Vision & Goals
+Product Positioning
+Axis SmartMatch AI positions itself as:
+“The intelligent financial matchmaker for Axis credit cards.”
+Unlike traditional comparison platforms, SmartMatch AI prioritizes:
+personalization
+explainability
+trust-first onboarding
+eligibility-aware recommendations
+quantified financial value
+
+Business Goals
+Increase recommendation-to-application conversion
+Reduce onboarding drop-offs
+Improve card activation rates
+Improve recommendation accuracy
+Reduce customer acquisition costs
+Increase customer trust
+
+User Goals
+Discover the best-fit credit card quickly
+Understand why a card is recommended
+Avoid rejection anxiety
+Maximize rewards and savings
+Experience frictionless onboarding
+
+North Star Metric
+Recommendation-to-Application Conversion Rate
+Definition:
+Percentage of users who receive a recommendation and start an application.
+
+4. User Personas
+Persona 1 — Cashback Optimizer
+Name
+Riya Sharma
+Age
+27
+Occupation
+Product Marketing Specialist
+Income
+₹14 LPA
+Spending Behavior
+online shopping
+food delivery
+utility payments
+ride-hailing apps
+frequent UPI usage
+Goals
+maximize cashback
+low annual fee
+easy reward redemption
+Frustrations
+confusing reward systems
+tracking multiple cards
+long onboarding forms
+Ideal Recommendation
+Axis ACE / Freecharge Plus
+
+Persona 2 — Travel Enthusiast
+Name
+Rahul Verma
+Age
+32
+Occupation
+Senior Software Engineer
+Income
+₹26 LPA
+Spending Behavior
+flights
+hotel bookings
+international spends
+premium dining
+Goals
+lounge access
+air miles
+premium travel rewards
+Frustrations
+generic cashback recommendations
+poor travel optimization
+Ideal Recommendation
+Axis Atlas / Magnus
+
+Persona 3 — First-Time Credit User
+Name
+Aman Kumar
+
+Age
+23
+Occupation
+Operations Associate
+Income
+₹4.8 LPA
+Spending Behavior
+UPI-first spending
+low monthly expenses
+beginner financial user
+Goals
+build credit score
+avoid hidden fees
+simple onboarding
+Frustrations
+fear of rejection
+confusing financial terms
+document uploads
+Ideal Recommendation
+Entry-level or lifetime-free cards
+
+5. Core Features
+1. Conversational AI Onboarding
+A chat-style onboarding flow that replaces traditional forms.
+Features
+quick-select options
+progressive disclosure
+conversational interface
+minimal typing effort
+Benefit
+Reduces onboarding fatigue and improves completion rates.
+
+2. Smart Data Collection
+Users can choose between:
+Fast Mode
+manual onboarding
+quick recommendation
+minimal data sharing
+Smart Mode
+SMS parsing
+statement uploads
+Freecharge transaction analysis
+higher recommendation accuracy
+Benefit
+Balances personalization with trust and privacy.
+
+3. Explainable Recommendation Engine
+The engine explains:
+why a card is recommended
+projected annual savings
+reward fit
+trade-offs
+approval likelihood
+Example
+“We recommend Axis ACE because your utility and food delivery transactions generate the highest cashback potential under this reward structure.”
+
+4. Projected Savings Estimation
+Users can view:
+estimated annual cashback
+reward value
+annual fee impact
+milestone benefits
+Benefit
+Makes financial value tangible and understandable.
+
+5. Eligibility-Aware Recommendations
+Recommendations are filtered based on:
+income range
+likely approval fit
+spending profile
+beginner vs premium user profile
+Benefit
+Reduces rejection anxiety and improves trust.
+Eligibility vs Approval Clarification
+The recommendation engine predicts recommendation-fit and eligibility likelihood based on user-provided and consented behavioral data.
+However, final card approval depends on issuer underwriting policies, KYC verification, and internal banking risk checks.
+Recommendations shown by SmartMatch AI are advisory and do not guarantee card issuance.
+UI Microcopy Example
+“High Approval Likelihood — Final approval subject to issuer verification.”
+
+6. Comparison Dashboard
+Top 3 recommended cards are compared based on:
+cashback
+annual fee
+travel perks
+approval likelihood
+ideal use case
+Benefit
+Provides controlled choice without overwhelming users.
+
+
+
+6. End-to-End User Journey
+Landing Page
+↓
+Consent Screen
+↓
+Conversational AI Onboarding
+↓
+Financial Context Collection
+↓
+AI Processing
+↓
+Recommendation Dashboard
+↓
+Comparison View
+↓
+Application Flow
+
+7. Detailed Screen Flow
+SCREEN 1 — Landing Page
+Objective
+Capture user attention and establish trust.
+UI Elements
+product headline
+CTA button
+trust badges
+estimated completion time
+Headline
+“Find Your Ideal Credit Card in Under 3 Minutes.”
+CTA
+“Start SmartMatch”
+Trust Signals
+No impact on credit score
+RBI-compliant encryption
+Trusted by Axis Bank
+
+SCREEN 2 — Consent Screen
+Objective
+Build trust before collecting financial data.
+Features
+modular permissions
+optional data-sharing controls
+plain-language explanations
+Required Inputs
+income range
+spending preference
+Optional Inputs
+SMS parsing
+statement upload
+Freecharge transaction history
+Security Messaging
+encrypted storage
+revocable permissions
+no spam guarantee
+
+SCREEN 3 — Conversational AI Onboarding
+Objective
+Reduce cognitive load and improve onboarding completion.
+Interaction Style
+chat-style onboarding
+quick-select chips
+progressive disclosure
+Example Questions
+What matters most?
+Cashback
+Travel
+Shopping
+Fuel
+Monthly income range?
+Existing credit card?
+Major spending categories?
+Comfortable paying annual fee?
+
+SCREEN 4 — Smart Data Collection
+Fast Mode
+quick onboarding
+manual answers
+instant recommendations
+Smart Mode
+SMS parsing
+bank statement upload
+Freecharge insights
+higher recommendation confidence
+
+SCREEN 5 — AI Analysis Screen
+Objective
+Turn waiting time into perceived intelligence.
+Dynamic Insights
+“Detected high dining transactions.”
+“Utility bills account for 22% of monthly spending.”
+“Current spending behavior favors cashback rewards.”
+
+SCREEN 6 — Recommendation Dashboard
+Key Elements
+recommended card
+match score
+confidence indicator
+projected annual savings
+why recommended
+alternative cards
+
+Example Recommendation
+Recommended Card
+Axis ACE
+Match Score
+92%
+Projected Annual Savings
+₹18,400/year
+Why This Fits
+high utility spending
+frequent food delivery transactions
+cashback optimization
+Trade-Off
+Travel-focused cards may provide stronger lounge benefits.
+
+SCREEN 7 — Comparison View
+Compare
+annual fee
+cashback
+travel perks
+approval likelihood
+best-use categories
+Limit comparison to top 3 cards.
+
+SCREEN 8 — Application Flow
+Features
+prefilled information
+save-and-resume
+estimated completion time
+minimal manual input
+Goal
+Reduce application abandonment.
+
+8. Technical Architecture
+Frontend
+React
+Tailwind CSS
+Framer Motion
+Responsibilities
+conversational UI
+onboarding flow
+recommendation dashboard
+animations and transitions
+
+Backend
+FastAPI / Node.js
+Responsibilities
+API management
+recommendation processing
+eligibility filtering
+data orchestration
+
+Database
+PostgreSQL
+Stores
+user profile data
+onboarding responses
+recommendation history
+anonymized analytics
+
+AI Layer
+Components
+recommendation engine
+NLP onboarding assistant
+explanation generator
+Responsibilities
+spending categorization
+card ranking
+explanation generation
+confidence scoring
+
+9. Data Strategy
+Data Inputs Used For Recommendations
+1. Manual User Inputs
+Collected during onboarding:
+income range
+spending preferences
+preferred rewards
+existing card ownership
+fee tolerance
+Purpose
+Build baseline user profile.
+
+2. SMS Parsing (Optional)
+Analyzes:
+transaction categories
+recurring spends
+merchant patterns
+Example Insights
+food delivery frequency
+fuel spends
+utility bill payments
+travel bookings
+Purpose
+Improve recommendation accuracy.
+
+3. Bank Statement Upload (Optional)
+Analyzes:
+monthly spending distribution
+recurring financial behavior
+spending consistency
+Purpose
+Generate high-confidence recommendations.
+
+4. Freecharge Transaction History
+Analyzes:
+bill payments
+recharge behavior
+merchant categories
+app ecosystem usage
+Purpose
+Recommend ecosystem-aligned cards such as Freecharge Plus.
+Freecharge Signal Mapping
+The recommendation engine uses Freecharge ecosystem behavior to improve personalization.
+
+Invite-Only Card Surfacing
+Premium cards are surfaced only when:
+income thresholds match 
+spending behavior aligns 
+confidence score exceeds threshold 
+premium usage likelihood is high 
+This prevents low-fit recommendations and improves trust.
+
+Derived Insights
+The AI engine derives:
+spending categories
+reward optimization potential
+lifestyle classification
+premium vs budget profile
+approval likelihood
+annual savings estimation
+
+Recommendation Logic
+
+Recommendation Formula
+Projected Annual Value =(Category Spend × Reward Rate)− Annual Fee
+Milestone Benefits
+Explainable AI Strategy
+To build user trust and improve recommendation transparency, SmartMatch AI uses an explainable recommendation framework instead of black-box AI outputs.
+Every recommendation generated by the system includes:
+why the card was selected 
+estimated financial value 
+spending categories influencing the recommendation 
+eligibility likelihood 
+trade-offs compared to alternative cards 
+recommendation confidence level 
+
+Explainability Framework
+Why This Card Fits
+The engine explains how the user’s spending behavior aligns with the card’s reward structure.
+Example
+“This card is ideal because your spending pattern is heavily utility and cashback-focused.”
+
+Why Not Other Cards
+The system transparently explains trade-offs between recommendations.
+Example
+“Travel-focused cards offer stronger lounge access but lower cashback efficiency for your current spending behavior.”
+
+Confidence Band System
+
+Recommendation Transparency Principles
+The recommendation engine follows four explainability principles:
+Transparent reasoning 
+No hidden ranking logic 
+User-friendly financial explanations 
+Clear distinction between recommendation-fit and final approval 
+
+Example Recommendation Explanation
+Recommended Card
+Axis ACE
+Recommendation Reason
+“Your utility payments, food delivery transactions, and cashback preference generate the highest projected reward value under the Axis ACE reward structure.”
+Confidence
+High
+Trade-Off
+“Travel-focused cards may provide stronger lounge access but lower cashback optimization for your current spending behavior.”
+
+Worked Example 1 — Cashback Optimizer
+User Profile
+Monthly utility bills: ₹12,000 
+Food delivery: ₹8,000 
+Shopping: ₹10,000 
+Annual fee tolerance: Low 
+Recommended Card : Axis ACE
+Reward Calculation
+Total Annual Rewards ₹13,440
+Annual Fee ₹499
+Net Annual Value ₹12,941
+Recommendation Reason
+Axis ACE generates the highest cashback value for utility-heavy spending behavior.
+
+Worked Example 2 — Travel User
+User Profile
+Flights: ₹25,000/month 
+Hotels: ₹15,000/month 
+Dining: ₹12,000/month 
+Recommended Card : Axis Atlas
+Estimated Annual Value
+Total Rewards ₹36,500
+Annual Fee ₹5,000
+Net Annual Value ₹31,500
+
+Technical Flow Diagram
+
+
+
+
+User Journey Flow Diagram
+
+
+
+
+
+
+
+
+
+
+
+
+Recommendation Engine Flow Diagram
+
+
+10. Security & Privacy Strategy
+Key Principles
+consent-first architecture
+encrypted data storage
+revocable permissions
+minimal data retention
+RBI-aligned privacy posture
+Trust Features
+optional data sharing
+no hidden permissions
+transparent recommendation reasoning
+no spam guarantee
+Compliance Note
+SmartMatch AI follows a consent-first architecture aligned with RBI digital lending and data privacy principles.
+The recommendation flow does not perform bureau pulls or hard credit checks during recommendation generation.
+All recommendations are advisory and subject to final issuer underwriting policies.
+This gives strong fintech maturity.
+Incident Response Playbook — Incorrect Recommendation Spike
+Detection Signals
+sudden drop in recommendation CTR 
+increase in recommendation dissatisfaction 
+abnormal recommendation distribution patterns 
+Immediate Actions
+pause affected recommendation logic 
+switch to fallback rule-based recommendations 
+notify product monitoring team 
+User Communication
+“We are currently improving recommendation accuracy for certain spending profiles.”
+Long-Term Resolution
+retrain scoring logic 
+improve transaction categorization 
+validate reward mappings with updated card policies
+
+11. User Stories & Acceptance Criteria
+User Story 1
+Story
+As a user, I want quick personalized recommendations so that I don’t manually compare multiple cards.
+Acceptance Criteria
+onboarding completed under 3 minutes
+recommendation includes top 3 cards
+projected savings displayed
+
+User Story 2
+Story
+As a user, I want transparent recommendations so that I trust the platform.
+Acceptance Criteria
+recommendation includes explanation
+confidence score displayed
+trade-offs visible
+
+User Story 3
+Story
+As a user, I want optional data-sharing controls so that I feel safe sharing financial information.
+Acceptance Criteria
+optional permissions visible
+manual onboarding available
+permissions revocable
+
+User Story 4
+Story
+As a user, I want conversational onboarding so that the process feels easier than filling long forms.
+Acceptance Criteria
+chat-style onboarding
+quick-select chips
+progress indicator visible
+
+User Story 5
+Story
+As a user, I want to compare multiple recommended cards so that I can make informed decisions.
+Acceptance Criteria
+comparison table available
+rewards and fees clearly shown
+top 3 cards displayed
+
+12. Prioritization Framework — MoSCoW
+MUST HAVE
+conversational onboarding
+recommendation engine
+recommendation dashboard
+explainable AI
+trust & consent architecture
+comparison view
+
+SHOULD HAVE
+SMS parsing
+projected savings visualization
+confidence scoring
+reward simulations
+save-and-resume flow
+
+COULD HAVE
+voice onboarding
+AI financial coach
+spend optimization insights
+card upgrade recommendations
+
+WON’T HAVE
+full KYC integration
+live bureau integration
+advanced underwriting systems
+real-time banking APIs
+
+
+
+TASK 3 — PITCH-READY WORKING PROTOTYPE
+Prototype Objective
+The prototype is designed to demonstrate how Axis SmartMatch AI delivers a low-friction, personalized, and trust-driven credit card discovery experience.
+The goal of the prototype is to:
+reduce onboarding drop-offs
+simplify financial decision-making
+build trust during data collection
+deliver explainable recommendations
+increase recommendation-to-application conversion
+The prototype focuses on creating a modern fintech onboarding experience inspired by platforms like CRED, Jupiter, and Fi Money.
+
+Prototype Design Principles
+The prototype is built around five key principles:
+
+Prototype Flow
+Landing Page
+↓
+Consent & Privacy Screen
+↓
+Conversational AI Onboarding
+↓
+Smart Data Collection
+↓
+AI Analysis Screen
+↓
+Recommendation Dashboard
+↓
+Comparison View
+↓
+Application Flow
+
+SCREEN 1 — LANDING PAGE
+Objective
+Capture user attention and establish trust immediately.
+Key Features
+premium fintech-style hero section
+estimated completion time
+clear value proposition
+strong CTA button
+trust indicators
+Headline
+“Find Your Ideal Credit Card in Under 3 Minutes.”
+CTA Button
+“Start SmartMatch”
+Trust Indicators
+No impact on credit score
+RBI-compliant encryption
+Trusted by Axis Bank
+UX Strategy
+The landing page minimizes cognitive load and immediately communicates user value instead of asking for financial information upfront.
+
+SCREEN 2 — CONSENT & PRIVACY SCREEN
+Objective
+Build trust before collecting user data.
+Key Features
+modular permission controls
+optional data sharing
+plain-language explanations
+transparent consent flow
+Required Inputs
+income range
+spending preferences
+Optional Inputs
+SMS parsing
+statement upload
+Freecharge transaction history
+Security Messaging
+bank-grade encryption
+revocable permissions
+no spam guarantee
+UX Strategy
+Instead of forcing users to share sensitive data immediately, the system explains why each permission improves recommendation accuracy.
+This reduces drop-offs caused by trust concerns.
+
+SCREEN 3 — CONVERSATIONAL AI ONBOARDING
+Objective
+Replace traditional long forms with an engaging conversational flow.
+Key Features
+chatbot-style interaction
+quick-select chips
+progress tracker
+minimal typing
+Example Questions
+What matters most to you?
+Cashback
+Travel
+Shopping
+Fuel
+Monthly income range?
+Existing credit card?
+Major spending categories?
+Comfortable paying annual fee?
+UX Strategy
+Conversation-based onboarding reduces perceived effort and improves onboarding completion rates compared to traditional forms.
+
+SCREEN 4 — SMART DATA COLLECTION
+Objective
+Collect richer financial insights without overwhelming users.
+Two Modes
+Fast Mode
+manual onboarding only
+instant recommendations
+minimal data sharing
+Smart Mode
+SMS parsing
+statement uploads
+Freecharge transaction analysis
+higher recommendation confidence
+UX Strategy
+Giving users control over how much data they share improves trust and reduces abandonment.
+
+SCREEN 5 — AI ANALYSIS SCREEN
+Objective
+Turn waiting time into perceived intelligence.
+Dynamic AI Insights
+Examples:
+“Detected high dining transactions.”
+“Utility bills account for 22% of monthly spending.”
+“Current spending behavior favors cashback rewards.”
+Visual Elements
+animated loading states
+intelligent progress updates
+recommendation preparation indicators
+UX Strategy
+Showing AI activity during processing increases user confidence and makes recommendations feel personalized.
+
+SCREEN 6 — RECOMMENDATION DASHBOARD
+Objective
+Present the most suitable card recommendation with clear reasoning.
+Key Features
+recommended card display
+projected annual savings
+match score
+confidence indicator
+“Why this card fits you”
+alternative recommendations
+CTA button
+
+Example Recommendation
+Recommended Card
+Axis ACE
+Match Score
+92%
+Projected Annual Savings
+₹18,400/year
+Why This Fits
+high utility spending
+frequent food delivery transactions
+cashback optimization
+Trade-Off
+Travel-focused cards may provide stronger lounge benefits but lower cashback value for your current spending profile.
+
+SCREEN 7 — COMPARISON VIEW
+Objective
+Allow users to compare top recommendations without overwhelming them.
+Comparison Parameters
+annual fee
+cashback
+travel perks
+approval likelihood
+ideal spending categories
+UX Strategy
+The system limits comparison to the top 3 cards to reduce decision fatigue while still giving users flexibility.
+
+SCREEN 8 — APPLICATION FLOW
+Objective
+Reduce application abandonment and maintain user momentum.
+Key Features
+prefilled information
+minimal manual inputs
+save-and-resume functionality
+estimated completion time
+UX Strategy
+Reducing repetitive form filling improves conversion rates and creates a smoother onboarding experience.
+
+Prototype Technology Stack
+
+Prototype Success Criteria
+The prototype will be considered successful if it demonstrates:
+low-friction onboarding
+personalized recommendations
+explainable AI logic
+trust-first consent handling
+fintech-grade UI/UX
+smooth recommendation flow
+clear business value
+
+Key Differentiators of the Prototype
+1. Fast Mode vs Smart Mode
+Users can choose between quick onboarding and deeper AI-powered personalization.
+
+2. Explainable AI
+Recommendations include transparent reasoning instead of black-box suggestions.
+
+3. Recommendation Confidence
+Each recommendation displays confidence indicators based on data quality and eligibility fit.
+
+4. Projected Savings Visualization
+Users can clearly see estimated financial benefits.
+
+5. “Why NOT Other Cards”
+The system explains trade-offs between recommendations, improving trust and transparency.
+
+Final Prototype Outcome
+The final prototype transforms credit card discovery from:
+form-heavy
+confusing
+generic
+into:
+conversational
+intelligent
+personalized
+explainable
+trust-driven
+The prototype demonstrates how AI and modern fintech UX can significantly improve recommendation accuracy, onboarding completion, and user trust within the Axis Bank and FreechargeBiz ecosystem.
+
+Current Problem | User Impact
+Too many card choices | Decision paralysis
+Long onboarding forms | High drop-offs
+Generic recommendations | Low trust
+Hidden reward conditions | Poor user experience
+No eligibility visibility | Fear of rejection
+Lack of transparency | Low conversion rates
+User Signal | Product Insight
+Frequent bill payments | Cashback-oriented profile
+High recharge activity | Digital-first user
+Merchant diversity | Lifestyle segmentation
+Consistent utility payments | High utility reward potential
+Frequent travel bookings | Travel card prioritization
+Factor | Weight
+Reward Fit | 30%
+Eligibility | 25%
+Net Annual Value | 20%
+User Preference Alignment | 15%
+Simplicity & Trust | 10%
+Confidence Level | Meaning
+High | Rich behavioral and transaction data available
+Medium | Partial financial insights available
+Low | Recommendation primarily based on manual inputs
+Category | Monthly Spend | Reward Rate | Annual Rewards
+Utility Bills | ₹12,000 | 5% | ₹7,200
+Food Delivery | ₹8,000 | 4% | ₹3,840
+Shopping | ₹10,000 | 2% | ₹2,400
+Category | Estimated Annual Rewards
+Flights | ₹18,000
+Hotels | ₹12,000
+Dining | ₹6,500
+Principle | Description
+Simplicity | Reduce cognitive overload during onboarding
+Personalization | Tailor recommendations using user behavior
+Explainability | Clearly explain why a card is recommended
+Trust | Make permissions transparent and optional
+Conversion Optimization | Reduce friction from onboarding to application
+Layer | Technology
+Frontend | Next.js
+Styling | Tailwind CSS
+Backend/API | Next.js API Routes
+Database | Supabase PostgreSQL
+Auth | Supabase Auth
+Storage | Supabase Storage
+Hosting | Vercel
+Animations | Framer Motion
