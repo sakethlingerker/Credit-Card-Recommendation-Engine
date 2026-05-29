@@ -279,9 +279,9 @@ export default function Home() {
                 <ApplicationScreen 
                   card={getApplyingCard()}
                   userData={{
-                    fullName: 'John Doe',
-                    email: 'example@example.com',
-                    phone: '1234567890',
+                    fullName: '',
+                    email: '',
+                    phone: '',
                     incomeRange: profile.incomeRange
                   }}
                   onBack={() => setCurrentScreen('DASHBOARD')}

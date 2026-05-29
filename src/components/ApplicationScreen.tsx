@@ -23,9 +23,9 @@ interface ApplicationScreenProps {
 
 export default function ApplicationScreen({ card, userData, onBack, onComplete }: ApplicationScreenProps) {
   // Mock form state prefilled with user details
-  const [fullName, setFullName] = useState(userData.fullName || 'John Doe');
-  const [email, setEmail] = useState(userData.email || 'example@example.com');
-  const [phone, setPhone] = useState(userData.phone || '1234567890');
+  const [fullName, setFullName] = useState(userData.fullName || '');
+  const [email, setEmail] = useState(userData.email || '');
+  const [phone, setPhone] = useState(userData.phone || '');
   const [employmentType, setEmploymentType] = useState('Salaried');
   const [panNumber, setPanNumber] = useState('');
   const [consented, setConsented] = useState(true);
@@ -145,7 +145,7 @@ export default function ApplicationScreen({ card, userData, onBack, onComplete }
               <div>
                 <label className="text-[10px] text-gray-400 font-semibold block mb-1">Full Name (Matching PAN)</label>
                 <input 
-                  type="text" required value={fullName} onChange={(e) => setFullName(e.target.value)}
+                  type="text" required placeholder="John Doe" value={fullName} onChange={(e) => setFullName(e.target.value)}
                   className="w-full bg-white/5 rounded-xl border border-white/10 px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-pink-500 transition-colors font-body"
                 />
               </div>
@@ -154,7 +154,7 @@ export default function ApplicationScreen({ card, userData, onBack, onComplete }
               <div>
                 <label className="text-[10px] text-gray-400 font-semibold block mb-1">Email Address</label>
                 <input 
-                  type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
+                  type="email" required placeholder="example@example.com" value={email} onChange={(e) => setEmail(e.target.value)}
                   className="w-full bg-white/5 rounded-xl border border-white/10 px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-pink-500 transition-colors font-body"
                 />
               </div>
@@ -165,7 +165,7 @@ export default function ApplicationScreen({ card, userData, onBack, onComplete }
                 <div className="relative">
                   <span className="absolute left-3.5 top-3 text-xs text-gray-500 font-semibold font-mono">+91</span>
                   <input 
-                    type="tel" required pattern="[6-9][0-9]{9}" value={phone} onChange={(e) => setPhone(e.target.value)}
+                    type="tel" required pattern="[6-9][0-9]{9}" placeholder="1234567890" value={phone} onChange={(e) => setPhone(e.target.value)}
                     className="w-full bg-white/5 rounded-xl border border-white/10 pl-11 pr-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-pink-500 transition-colors font-mono"
                   />
                 </div>
